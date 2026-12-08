@@ -1,4 +1,4 @@
-import type { EventItem, EventSearchInput, SourceAdapter } from "../types.js";
+import type { EventItem, EventSearchInput, SourceAdapter } from "../types";
 
 /** Deterministic stub for local/CI until partner contracts are live. */
 export class StubEventAdapter

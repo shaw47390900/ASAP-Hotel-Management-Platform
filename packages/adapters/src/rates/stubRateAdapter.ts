@@ -1,4 +1,4 @@
-import type { RateItem, RatePullInput, SourceAdapter } from "../types.js";
+import type { RateItem, RatePullInput, SourceAdapter } from "../types";
 
 export class StubRateAdapter
   implements SourceAdapter<RatePullInput, RateItem>

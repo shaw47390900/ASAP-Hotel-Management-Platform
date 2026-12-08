@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
-import { StubEventAdapter } from "./events/stubEventAdapter.js";
-import { StubRateAdapter } from "./rates/stubRateAdapter.js";
-import { StubReviewAdapter } from "./reviews/stubReviewAdapter.js";
+import { StubEventAdapter } from "./events/stubEventAdapter";
+import { StubRateAdapter } from "./rates/stubRateAdapter";
+import { StubReviewAdapter } from "./reviews/stubReviewAdapter";
 
 describe("stub adapters", () => {
   it("returns events for a geo search", async () => {

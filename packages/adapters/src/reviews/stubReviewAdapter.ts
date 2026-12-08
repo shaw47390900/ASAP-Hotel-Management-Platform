@@ -1,4 +1,4 @@
-import type { ReviewItem, ReviewSyncInput, SourceAdapter } from "../types.js";
+import type { ReviewItem, ReviewSyncInput, SourceAdapter } from "../types";
 
 export class StubReviewAdapter
   implements SourceAdapter<ReviewSyncInput, ReviewItem>
