@@ -1,0 +1,57 @@
+{
+  "propertyId": "lgaap",
+  "currency": "USD",
+  "asOf": "2026-10-28",
+  "own": {
+    "name": "New York LaGuardia Airport Marriott",
+    "bar": 189,
+    "roomTypeHint": "Standard King BAR"
+  },
+  "comps": [
+    {
+      "id": "aloft-lga",
+      "name": "Aloft New York LaGuardia Airport",
+      "role": "peer",
+      "address": "100-15 Ditmars Blvd, East Elmhurst, NY 11369",
+      "distanceKm": 0.2,
+      "bar": 175,
+      "roomTypeHint": "Standard BAR"
+    },
+    {
+      "id": "courtyard-lga",
+      "name": "Courtyard New York LaGuardia Airport",
+      "role": "pricing_power",
+      "address": "90-10 Grand Central Pkwy, East Elmhurst, NY 11369",
+      "distanceKm": 1.1,
+      "bar": 205,
+      "roomTypeHint": "Standard BAR"
+    },
+    {
+      "id": "fairfield-lga",
+      "name": "Fairfield Inn New York LaGuardia Airport/Flushing",
+      "role": "peer",
+      "address": "41-03 112th St, Corona, NY 11368",
+      "distanceKm": 2.4,
+      "bar": 159,
+      "roomTypeHint": "Standard BAR"
+    },
+    {
+      "id": "hgi-lga",
+      "name": "Hilton Garden Inn New York LaGuardia Airport",
+      "role": "peer",
+      "address": "37-10 114th St, Corona, NY 11368",
+      "distanceKm": 2.8,
+      "bar": 169,
+      "roomTypeHint": "Standard BAR"
+    },
+    {
+      "id": "comfort-lga",
+      "name": "Comfort Inn & Suites LaGuardia Airport",
+      "role": "peer",
+      "address": "100-15 Ditmars Blvd area comps, East Elmhurst, NY",
+      "distanceKm": 1.5,
+      "bar": 149,
+      "roomTypeHint": "Standard BAR"
+    }
+  ]
+}

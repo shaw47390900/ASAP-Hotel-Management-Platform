@@ -1,0 +1,22 @@
+{
+  "_readme": "Extra event sources for this hotel. Ticketmaster is built in (needs TICKETMASTER_API_KEY). Add official calendar feeds (iCal) from the local CVB, convention centers, stadiums, universities and associations here. Entries with enabled=false are ignored. sourceType: cvb | venue | university | calendar. For a single-venue calendar, set 'venue' so events get map coordinates.",
+  "sources": [
+    {
+      "id": "example-cvb",
+      "label": "Example CVB calendar (replace URL)",
+      "type": "ical",
+      "sourceType": "cvb",
+      "url": "https://example.com/events.ics",
+      "enabled": false
+    },
+    {
+      "id": "example-venue",
+      "label": "Example venue calendar (replace URL)",
+      "type": "ical",
+      "sourceType": "venue",
+      "url": "https://example.com/venue.ics",
+      "venue": { "name": "Example Convention Center", "address": "123 Main St", "lat": 33.7193, "lng": -118.283 },
+      "enabled": false
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "eventId": "sp-sample-1",
+    "name": "Port of Los Angeles Holiday Harbor Festival",
+    "startsAt": "2026-12-12T10:00:00-08:00",
+    "endsAt": "2026-12-13T18:00:00-08:00",
+    "venue": "San Pedro waterfront",
+    "organizer": "Port of Los Angeles",
+    "sourceUrl": "https://www.portoflosangeles.org/",
+    "infoUrl": null,
+    "publicEmail": null,
+    "emailStatus": "not_found",
+    "lat": 33.741,
+    "lng": -118.279,
+    "category": "community"
+  },
+  {
+    "eventId": "sp-sample-2",
+    "name": "Long Beach Convention Center Trade Show",
+    "startsAt": "2027-01-13T08:00:00-08:00",
+    "endsAt": "2027-01-15T17:00:00-08:00",
+    "venue": "Long Beach Convention & Entertainment Center",
+    "organizer": "Long Beach Convention Center",
+    "sourceUrl": "https://www.longbeachcc.com/",
+    "infoUrl": null,
+    "publicEmail": null,
+    "emailStatus": "not_found",
+    "lat": 33.7647,
+    "lng": -118.1894,
+    "category": "conference"
+  }
+]

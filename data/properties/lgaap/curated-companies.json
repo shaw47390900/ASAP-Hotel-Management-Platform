@@ -1,0 +1,248 @@
+{
+  "_readme": "Hand-picked companies near the LaGuardia Marriott that may need meeting rooms, banquet space, or overnight rooms for visitors. Periodic outreach accounts — not a one-time event. Confirm contacts on the company website before sending. lastVerified = YYYY-MM-DD.",
+  "companies": [
+    {
+      "id": "elmhurst-hospital",
+      "name": "NYC Health + Hospitals / Elmhurst",
+      "industry": "Hospital / healthcare",
+      "address": "79-01 Broadway, Elmhurst, NY 11373",
+      "lat": 40.7385,
+      "lng": -73.8784,
+      "website": "https://www.nychealthandhospitals.org/elmhurst/",
+      "why": "Large hospital campus near the hotel; visiting physicians, training, and admin meetings often need nearby rooms and meeting space.",
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "id": "nyp-queens",
+      "name": "NewYork-Presbyterian Queens",
+      "industry": "Hospital / healthcare",
+      "address": "56-45 Main Street, Flushing, NY 11355",
+      "lat": 40.7472,
+      "lng": -73.8256,
+      "website": "https://www.nyp.org/queens",
+      "why": "Regional medical center; conferences, visiting specialists, and family lodging around procedures.",
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "id": "flushing-hospital",
+      "name": "Flushing Hospital Medical Center",
+      "industry": "Hospital / healthcare",
+      "address": "4500 Parsons Blvd, Flushing, NY 11355",
+      "lat": 40.7553,
+      "lng": -73.8158,
+      "website": "https://flushinghospital.org/",
+      "why": "Community hospital with education and visitor lodging needs.",
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "id": "st-johns-university",
+      "name": "St. John's University",
+      "industry": "University",
+      "address": "8000 Utopia Parkway, Queens, NY 11439",
+      "lat": 40.7221,
+      "lng": -73.7942,
+      "website": "https://www.stjohns.edu/",
+      "why": "Campus events, athletics travel, commencement guests, and visiting faculty within hotel radius.",
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "id": "laguardia-cc",
+      "name": "LaGuardia Community College (CUNY)",
+      "industry": "University",
+      "address": "31-10 Thomson Avenue, Long Island City, NY 11101",
+      "lat": 40.7439,
+      "lng": -73.9353,
+      "website": "https://www.laguardia.edu/",
+      "why": "Named for the airport market; orientations, partner meetings, and visiting educators.",
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "id": "queens-college",
+      "name": "Queens College (CUNY)",
+      "industry": "University",
+      "address": "65-30 Kissena Blvd, Flushing, NY 11367",
+      "lat": 40.7367,
+      "lng": -73.8203,
+      "website": "https://www.qc.cuny.edu/",
+      "why": "Large campus with conferences, performances, and parent/alumni overnight stays.",
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "id": "vaughn-college",
+      "name": "Vaughn College of Aeronautics and Technology",
+      "industry": "Aviation education",
+      "address": "86-01 23rd Avenue, East Elmhurst, NY 11369",
+      "lat": 40.7675,
+      "lng": -73.8802,
+      "website": "https://www.vaughn.edu/",
+      "why": "Adjacent to LGA; aviation training visits, industry partners, and student-family stays.",
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "id": "delta-lga",
+      "name": "Delta Air Lines — LaGuardia operations",
+      "industry": "Airline",
+      "address": "LaGuardia Airport, Queens, NY 11371",
+      "lat": 40.7769,
+      "lng": -73.8740,
+      "website": "https://www.delta.com/",
+      "why": "Major LGA carrier; crew layovers, irregular-ops lodging, and airline meeting needs.",
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "id": "american-lga",
+      "name": "American Airlines — LaGuardia operations",
+      "industry": "Airline",
+      "address": "LaGuardia Airport, Queens, NY 11371",
+      "lat": 40.7747,
+      "lng": -73.8721,
+      "website": "https://www.aa.com/",
+      "why": "LGA carrier with crew and disruption lodging demand.",
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "id": "jetblue-lga",
+      "name": "JetBlue — LaGuardia operations",
+      "industry": "Airline",
+      "address": "LaGuardia Airport, Queens, NY 11371",
+      "lat": 40.7755,
+      "lng": -73.8730,
+      "website": "https://www.jetblue.com/",
+      "why": "LGA carrier; crew and weather-disruption room blocks.",
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "id": "port-authority-lga",
+      "name": "Port Authority of NY & NJ — LaGuardia",
+      "industry": "Airport authority",
+      "address": "LaGuardia Airport, Queens, NY 11371",
+      "lat": 40.7760,
+      "lng": -73.8728,
+      "website": "https://www.panynj.gov/airports/laguardia.html",
+      "why": "Airport projects, contractors, and stakeholder meetings near the hotel.",
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "id": "swissport-lga",
+      "name": "Swissport — LaGuardia",
+      "industry": "Aviation services",
+      "address": "LaGuardia Airport, Queens, NY 11371",
+      "lat": 40.7738,
+      "lng": -73.8715,
+      "website": "https://www.swissport.com/",
+      "why": "Ground handling staff training and visiting corporate teams.",
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "id": "kaufman-astoria",
+      "name": "Kaufman Astoria Studios",
+      "industry": "Film / TV production",
+      "address": "34-12 36th Street, Astoria, NY 11106",
+      "lat": 40.7566,
+      "lng": -73.9242,
+      "website": "https://www.kaufmanastoria.com/",
+      "why": "Active production campus; crews often need nearby hotel rooms and early call catering space.",
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "id": "silvercup-studios",
+      "name": "Silvercup Studios",
+      "industry": "Film / TV production",
+      "address": "42-25 21st Street, Long Island City, NY 11101",
+      "lat": 40.7496,
+      "lng": -73.9445,
+      "website": "https://www.silvercupstudios.com/",
+      "why": "Major Queens studio; production coordinators book crew lodging.",
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "id": "museum-moving-image",
+      "name": "Museum of the Moving Image",
+      "industry": "Museum / events",
+      "address": "36-01 35th Avenue, Astoria, NY 11106",
+      "lat": 40.7563,
+      "lng": -73.9240,
+      "website": "https://movingimage.org/",
+      "why": "Screenings, premieres, and industry events with out-of-town guests.",
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "id": "usta-bjk",
+      "name": "USTA Billie Jean King National Tennis Center",
+      "industry": "Sports venue / events",
+      "address": "Flushing Meadows-Corona Park, Flushing, NY 11368",
+      "lat": 40.7499,
+      "lng": -73.8456,
+      "website": "https://www.ustabjkntc.com/",
+      "why": "Year-round tennis events besides US Open; federations and juniors need nearby rooms.",
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "id": "citi-field-groups",
+      "name": "Citi Field / New York Mets — groups & events",
+      "industry": "Sports venue / events",
+      "address": "41 Seaver Way, Queens, NY 11368",
+      "lat": 40.7571,
+      "lng": -73.8458,
+      "website": "https://www.mlb.com/mets/ballpark/tours",
+      "why": "Next door to the hotel market; group outings, concerts, and visiting-club travel partners.",
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "id": "queens-chamber",
+      "name": "Queens Chamber of Commerce",
+      "industry": "Business association",
+      "address": "75-20 Astoria Blvd, East Elmhurst, NY 11370",
+      "lat": 40.7640,
+      "lng": -73.8895,
+      "website": "https://www.queenschamber.org/",
+      "why": "Local business network; referrals for meetings and member events near LGA.",
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "id": "resorts-world-nyc",
+      "name": "Resorts World New York City",
+      "industry": "Hospitality / gaming",
+      "address": "110-00 Rockaway Blvd, Jamaica, NY 11420",
+      "lat": 40.6729,
+      "lng": -73.8326,
+      "website": "https://www.rwnewyork.com/",
+      "why": "Large attraction south of LGA; overflow lodging and partner meetings when the property is full.",
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "id": "coned-queens",
+      "name": "Con Edison — Queens operations",
+      "industry": "Utilities",
+      "address": "31-01 20th Avenue, Astoria, NY 11105",
+      "lat": 40.7768,
+      "lng": -73.9065,
+      "website": "https://www.coned.com/",
+      "why": "Field projects and contractor teams periodically need nearby lodging and meeting rooms.",
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "id": "college-point-corporate",
+      "name": "College Point Corporate / industrial tenants",
+      "industry": "Corporate / industrial park",
+      "address": "College Point Blvd, College Point, NY 11356",
+      "lat": 40.7845,
+      "lng": -73.8458,
+      "website": "https://www.nyc.gov/",
+      "why": "Dense employment area north of the hotel; companies host training and client visits.",
+      "publicEmail": null,
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "id": "passura-air-services",
+      "name": "Airline catering & ramp partners (LGA)",
+      "industry": "Aviation services",
+      "address": "LaGuardia Airport, Queens, NY 11371",
+      "lat": 40.7729,
+      "lng": -73.8702,
+      "website": "https://www.laguardiaairport.com/",
+      "why": "Catering and ramp vendors run shift handoffs and vendor meetings that spill into nearby hotels.",
+      "lastVerified": "2026-12-07"
+    }
+  ]
+}

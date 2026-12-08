@@ -1,0 +1,32 @@
+[
+  {
+    "eventId": "maui-sample-1",
+    "name": "Maui Holiday Craft Fair",
+    "startsAt": "2026-12-11T10:00:00-10:00",
+    "endsAt": "2026-12-13T21:00:00-10:00",
+    "venue": "War Memorial Complex, Wailuku",
+    "organizer": "Maui County Fair Association",
+    "sourceUrl": "https://www.mauicountyfair.com/",
+    "infoUrl": null,
+    "publicEmail": null,
+    "emailStatus": "not_found",
+    "lat": 20.8799,
+    "lng": -156.5003,
+    "category": "community"
+  },
+  {
+    "eventId": "maui-sample-2",
+    "name": "Kahului Business Networking Breakfast",
+    "startsAt": "2026-12-09T07:30:00-10:00",
+    "endsAt": "2026-12-09T09:00:00-10:00",
+    "venue": "Kahului area",
+    "organizer": "Maui Chamber of Commerce",
+    "sourceUrl": "https://www.mauichamber.com/",
+    "infoUrl": null,
+    "publicEmail": "info@mauichamber.com",
+    "emailStatus": "sample_public_listing",
+    "lat": 20.8893,
+    "lng": -156.4729,
+    "category": "conference"
+  }
+]

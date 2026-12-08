@@ -1,0 +1,70 @@
+# --- Dependencies ---
+node_modules/
+.pnpm-store/
+
+# --- Next.js / Node build & cache ---
+.next/
+out/
+dist/
+build/
+coverage/
+.turbo/
+.cache/
+*.tsbuildinfo
+.eslintcache
+.vite/
+
+# --- .NET build ---
+bin/
+obj/
+*.user
+*.suo
+*.dll
+*.exe
+*.pdb
+
+# --- Secrets & local env (keep .env.example) ---
+.env
+.env.*
+!.env.example
+**/appsettings.*.local.json
+*.pem
+*.key
+credentials.json
+service-account*.json
+
+# --- Logs & temp ---
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+tmp/
+temp/
+*.tmp
+*.temp
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# --- Editors / local tooling ---
+.vs/
+.vscode/
+.idea/
+.cursor/
+*.swp
+*.swo
+*~
+
+# --- Test / deploy artifacts ---
+playwright-report/
+test-results/
+.vercel/
+agent-tools/
+
+# --- Misc local ---
+*.local
+!*.example

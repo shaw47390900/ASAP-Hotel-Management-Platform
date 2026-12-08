@@ -1,0 +1,17 @@
+{
+  "name": "asap-asset-management-platform",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@9.15.0",
+  "scripts": {
+    "dev": "pnpm --filter @ahm/web dev",
+    "dev:leads-api": "dotnet run --project apps/LeadsApi --launch-profile http",
+    "build": "pnpm -r build",
+    "test": "pnpm -r test && dotnet test apps/LeadsApi/LeadsApi.sln",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

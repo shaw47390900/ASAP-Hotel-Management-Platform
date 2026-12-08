@@ -1,0 +1,48 @@
+{
+  "propertyId": "maui-seaside",
+  "currency": "USD",
+  "asOf": "2026-10-28",
+  "own": {
+    "name": "Maui Seaside Hotel",
+    "bar": 229,
+    "roomTypeHint": "Standard Ocean View BAR"
+  },
+  "comps": [
+    {
+      "id": "courtyard-kahului",
+      "name": "Courtyard by Marriott Maui Kahului Airport",
+      "role": "pricing_power",
+      "address": "532 Keolani Pl, Kahului, HI 96732",
+      "distanceKm": 3.2,
+      "bar": 279,
+      "roomTypeHint": "Standard BAR"
+    },
+    {
+      "id": "marriott-maui-ocean-club",
+      "name": "Marriott's Maui Ocean Club",
+      "role": "peer",
+      "address": "100 Nohea Kai Dr, Lahaina, HI 96761",
+      "distanceKm": 38.0,
+      "bar": 389,
+      "roomTypeHint": "Studio BAR"
+    },
+    {
+      "id": "ac-maui",
+      "name": "AC Hotel Maui Wailea",
+      "role": "peer",
+      "address": "10 Wailea Gateway Pl, Wailea, HI 96753",
+      "distanceKm": 28.5,
+      "bar": 349,
+      "roomTypeHint": "Standard BAR"
+    },
+    {
+      "id": "hilton-garden-kahului",
+      "name": "Hilton Garden Inn Maui Kahului Airport",
+      "role": "peer",
+      "address": "140 Dale Zwick Blvd, Kahului, HI 96732",
+      "distanceKm": 2.8,
+      "bar": 259,
+      "roomTypeHint": "Standard BAR"
+    }
+  ]
+}

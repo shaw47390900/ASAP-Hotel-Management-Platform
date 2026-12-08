@@ -1,0 +1,78 @@
+{
+  "propertyId": "lgaap",
+  "note": "Cached snapshot. Set GOOGLE_PLACES_API_KEY to refresh from Google Places (Maps) live. Places API returns up to 5 most relevant reviews per request.",
+  "summary": {
+    "overallRating": 3.6,
+    "totalReviews": 2487,
+    "sourcesRepresented": ["google"],
+    "negativeThemes": [
+      "Room temperature / AC",
+      "Wi-Fi reliability",
+      "Noise",
+      "Parking",
+      "F&B experience"
+    ],
+    "categoryCounts": {
+      "clean": 2,
+      "service": 3,
+      "facilities": 3,
+      "fb": 2,
+      "value": 2
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=14951276839084097546",
+    "live": false,
+    "needsApiKey": true
+  },
+  "reviews": [
+    {
+      "id": "cache-1",
+      "source": "google",
+      "rating": 2,
+      "date": "2026-09-12",
+      "author": "TravelGuest42",
+      "title": null,
+      "content": "Room was clean enough but AC took forever and Wi-Fi dropped overnight. Shuttle was helpful though.",
+      "categories": ["facilities", "clean"]
+    },
+    {
+      "id": "cache-2",
+      "source": "google",
+      "rating": 5,
+      "date": "2026-09-20",
+      "author": "BizFlyerNY",
+      "title": null,
+      "content": "Excellent location for LGA. Staff at the front desk went out of their way to help with an early flight.",
+      "categories": ["service", "value"]
+    },
+    {
+      "id": "cache-3",
+      "source": "google",
+      "rating": 3,
+      "date": "2026-08-05",
+      "author": "MidwestTripper",
+      "title": null,
+      "content": "Good airport shuttle and decent sleep quality. Restaurant felt more like a bar; food was overpriced for what you get.",
+      "categories": ["fb", "value"]
+    },
+    {
+      "id": "cache-4",
+      "source": "google",
+      "rating": 4,
+      "date": "2026-07-18",
+      "author": "Anna K.",
+      "title": null,
+      "content": "Clean room, friendly staff, easy access to Citi Field. Parking fee stung a bit.",
+      "categories": ["clean", "service", "value"]
+    },
+    {
+      "id": "cache-5",
+      "source": "google",
+      "rating": 2,
+      "date": "2026-09-01",
+      "author": "NightOwlFlyer",
+      "title": null,
+      "content": "Convenient to LGA but the room ran warm and hallway noise was noticeable after midnight.",
+      "categories": ["facilities"]
+    }
+  ]
+}

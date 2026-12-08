@@ -1,0 +1,52 @@
+{
+  "propertyId": "lgbspdt",
+  "note": "Cached sample until GOOGLE_PLACES_API_KEY is set for live Google Maps reviews.",
+  "summary": {
+    "overallRating": 3.9,
+    "totalReviews": 1800,
+    "sourcesRepresented": ["google"],
+    "negativeThemes": ["Parking cost", "Elevator wait", "Restaurant wait times"],
+    "categoryCounts": {
+      "clean": 2,
+      "service": 3,
+      "facilities": 2,
+      "fb": 2,
+      "value": 2,
+      "location": 3
+    },
+    "live": false,
+    "needsApiKey": true
+  },
+  "reviews": [
+    {
+      "id": "sp-1",
+      "source": "google",
+      "rating": 5,
+      "date": "2026-09-25",
+      "author": "HarborGuest",
+      "title": null,
+      "content": "Beautiful marina views and a short walk to the waterfront. Cookie at check-in still hits. Great for cruise embarkation.",
+      "categories": ["location", "service"]
+    },
+    {
+      "id": "sp-2",
+      "source": "google",
+      "rating": 3,
+      "date": "2026-08-14",
+      "author": "LAWeekender",
+      "title": null,
+      "content": "Rooms were clean but parking felt expensive and the restaurant wait was long on Saturday night.",
+      "categories": ["clean", "value", "fb"]
+    },
+    {
+      "id": "sp-3",
+      "source": "google",
+      "rating": 4,
+      "date": "2026-10-05",
+      "author": "PortVisitor",
+      "title": null,
+      "content": "Solid DoubleTree. Pool area is nice and staff helped with late checkout before our flight.",
+      "categories": ["service", "facilities"]
+    }
+  ]
+}

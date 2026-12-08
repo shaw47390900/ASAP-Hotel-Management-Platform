@@ -1,0 +1,12 @@
+{
+  "name": "@ahm/db",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "echo \"sql schema only\"",
+    "test": "echo \"no db unit tests yet\"",
+    "typecheck": "echo \"no ts in db package yet\"",
+    "lint": "echo \"no lint configured yet\""
+  }
+}

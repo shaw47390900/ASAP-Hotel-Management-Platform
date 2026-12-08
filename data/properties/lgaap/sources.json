@@ -1,0 +1,85 @@
+{
+  "_readme": "LaGuardia Phase 1 source registry. Each row has a type so more sources can be added later without changing the pipeline. Defaults: horizonDays 90, radius from properties.json (20 miles ≈ 32 km). Types: mlb | nhl | espn | manual | company | ical | tribe. Ticketmaster is built in when TICKETMASTER_API_KEY is set. Set enabled=false to park a source.",
+  "timeZone": "America/New_York",
+  "horizonDays": 90,
+  "sources": [
+    {
+      "id": "mets",
+      "label": "New York Mets (MLB)",
+      "type": "mlb",
+      "teamId": 121,
+      "_note": "Citi Field home games — dated demand near the hotel. Off-season returns 0 until spring."
+    },
+    {
+      "id": "knicks",
+      "label": "New York Knicks (NBA)",
+      "type": "espn",
+      "path": "basketball/nba",
+      "teamId": 18,
+      "_note": "MSG home games within ~20 mi — winter dated demand."
+    },
+    {
+      "id": "rangers",
+      "label": "New York Rangers (NHL)",
+      "type": "nhl",
+      "teamCode": "NYR",
+      "_note": "MSG home games — winter dated demand."
+    },
+    {
+      "id": "nets",
+      "label": "Brooklyn Nets (NBA)",
+      "type": "espn",
+      "path": "basketball/nba",
+      "teamId": 17
+    },
+    {
+      "id": "giants",
+      "label": "New York Giants (NFL)",
+      "type": "espn",
+      "path": "football/nfl",
+      "teamId": 19
+    },
+    {
+      "id": "jets",
+      "label": "New York Jets (NFL)",
+      "type": "espn",
+      "path": "football/nfl",
+      "teamId": 20
+    },
+    {
+      "id": "stjohns-mbb",
+      "label": "St. John's Basketball (NCAA)",
+      "type": "espn",
+      "path": "basketball/mens-college-basketball",
+      "teamId": 2599
+    },
+    {
+      "id": "curated-events",
+      "label": "Curated events",
+      "type": "manual",
+      "file": "curated-events.json",
+      "_note": "Javits shows, USTA, Citi concerts, Marathon — organizer preferred."
+    },
+    {
+      "id": "nearby-companies",
+      "label": "Nearby companies",
+      "type": "company",
+      "file": "curated-companies.json",
+      "_note": "Periodic meeting/room demand accounts within the search radius."
+    },
+
+    { "id": "yankees", "label": "New York Yankees (MLB)", "type": "mlb", "teamId": 147, "enabled": false },
+    { "id": "liberty", "label": "New York Liberty (WNBA)", "type": "espn", "path": "basketball/wnba", "teamId": 9, "enabled": false },
+    { "id": "nycfc", "label": "New York City FC (MLS)", "type": "espn", "path": "soccer/usa.1", "teamId": 17606, "enabled": false },
+    { "id": "redbulls", "label": "Red Bull New York (MLS)", "type": "espn", "path": "soccer/usa.1", "teamId": 190, "enabled": false },
+    {
+      "id": "ubs-arena",
+      "label": "UBS Arena calendar",
+      "type": "tribe",
+      "url": "https://ubsarena.com",
+      "sourceType": "venue",
+      "enabled": false,
+      "_note": "Parked: feed returned HTTP 403. Re-enable when a working method is configured."
+    }
+  ]
+}

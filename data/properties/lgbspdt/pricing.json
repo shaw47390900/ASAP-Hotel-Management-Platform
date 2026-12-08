@@ -1,0 +1,48 @@
+{
+  "propertyId": "lgbspdt",
+  "currency": "USD",
+  "asOf": "2026-10-28",
+  "own": {
+    "name": "DoubleTree by Hilton Hotel San Pedro - Port of Los Angeles",
+    "bar": 219,
+    "roomTypeHint": "Standard King BAR"
+  },
+  "comps": [
+    {
+      "id": "sheraton-san-pedro",
+      "name": "Sheraton San Pedro / Port of LA area comps",
+      "role": "peer",
+      "address": "San Pedro, CA",
+      "distanceKm": 2.1,
+      "bar": 199,
+      "roomTypeHint": "Standard BAR"
+    },
+    {
+      "id": "hilton-long-beach",
+      "name": "Hilton Long Beach",
+      "role": "pricing_power",
+      "address": "701 W Ocean Blvd, Long Beach, CA 90831",
+      "distanceKm": 11.5,
+      "bar": 249,
+      "roomTypeHint": "Standard BAR"
+    },
+    {
+      "id": "renaissance-long-beach",
+      "name": "Renaissance Long Beach Hotel",
+      "role": "peer",
+      "address": "111 E Ocean Blvd, Long Beach, CA 90802",
+      "distanceKm": 12.0,
+      "bar": 239,
+      "roomTypeHint": "Standard BAR"
+    },
+    {
+      "id": "courtyard-torrance",
+      "name": "Courtyard Los Angeles Torrance/Palos Verdes",
+      "role": "peer",
+      "address": "2633 Sepulveda Blvd, Torrance, CA",
+      "distanceKm": 14.0,
+      "bar": 189,
+      "roomTypeHint": "Standard BAR"
+    }
+  ]
+}

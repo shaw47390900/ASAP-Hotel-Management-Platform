@@ -1,0 +1,51 @@
+{
+  "propertyId": "maui-seaside",
+  "note": "Cached sample until GOOGLE_PLACES_API_KEY is set for live Google Maps reviews.",
+  "summary": {
+    "overallRating": 3.9,
+    "totalReviews": 1587,
+    "sourcesRepresented": ["google"],
+    "negativeThemes": ["Aging rooms", "Airport noise", "Pool hours"],
+    "categoryCounts": {
+      "clean": 2,
+      "service": 3,
+      "facilities": 2,
+      "value": 3,
+      "location": 2
+    },
+    "live": false,
+    "needsApiKey": true
+  },
+  "reviews": [
+    {
+      "id": "ms-1",
+      "source": "google",
+      "rating": 4,
+      "date": "2026-09-18",
+      "author": "IslandHopper",
+      "title": null,
+      "content": "Convenient for the airport and Costco run. Pool was pleasant and staff were friendly. Rooms are simple but clean.",
+      "categories": ["service", "clean", "value"]
+    },
+    {
+      "id": "ms-2",
+      "source": "google",
+      "rating": 3,
+      "date": "2026-08-22",
+      "author": "MauiWeek",
+      "title": null,
+      "content": "Good location near Kahului Harbor. Some rooms feel dated and you can hear planes at times.",
+      "categories": ["facilities", "location"]
+    },
+    {
+      "id": "ms-3",
+      "source": "google",
+      "rating": 5,
+      "date": "2026-10-01",
+      "author": "AlohaTravel",
+      "title": null,
+      "content": "Great value for Maui. Restaurant on site was solid and the shuttle tip helped our early flight.",
+      "categories": ["value", "service", "fb"]
+    }
+  ]
+}

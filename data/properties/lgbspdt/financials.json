@@ -1,0 +1,390 @@
+{
+  "propertyId": "lgbspdt",
+  "currency": "USD",
+  "roomsAvailable": 223,
+  "note": "Synthetic hotel P&L for DoubleTree San Pedro prototype \u2014 not real property financials.",
+  "kpiDefinitions": [
+    {
+      "key": "occupancy",
+      "label": "Occupancy",
+      "formula": "Rooms sold \u00f7 rooms available"
+    },
+    {
+      "key": "adr",
+      "label": "ADR",
+      "formula": "Rooms revenue \u00f7 rooms sold"
+    },
+    {
+      "key": "revpar",
+      "label": "RevPAR",
+      "formula": "Rooms revenue \u00f7 rooms available (= ADR \u00d7 Occ)"
+    },
+    {
+      "key": "trevpar",
+      "label": "TRevPAR",
+      "formula": "Total revenue \u00f7 rooms available"
+    },
+    {
+      "key": "goppar",
+      "label": "GOPPAR",
+      "formula": "GOP \u00f7 rooms available"
+    },
+    {
+      "key": "flowThrough",
+      "label": "Flow-through",
+      "formula": "\u0394 GOP \u00f7 \u0394 Total revenue (vs prior month)"
+    },
+    {
+      "key": "payrollPct",
+      "label": "Payroll %",
+      "formula": "Total payroll \u00f7 total revenue"
+    },
+    {
+      "key": "fbMargin",
+      "label": "F&B department profit %",
+      "formula": "F&B profit \u00f7 F&B revenue"
+    }
+  ],
+  "periods": [
+    {
+      "month": "2026-06",
+      "roomsSold": 11820,
+      "roomsAvailable": 13140,
+      "occupancyPct": 90.0,
+      "adr": 147,
+      "revpar": 132.7,
+      "roomsRevenue": 1742504,
+      "fbRevenue": 382200,
+      "otherRevenue": 92040,
+      "revenue": 2216744,
+      "trevpar": 168.7,
+      "roomsExpense": 366600,
+      "fbExpense": 271440,
+      "payroll": 460200,
+      "utilities": 76440,
+      "repairs": 54600,
+      "housekeeping": 118560,
+      "marketing": 37440,
+      "insurance": 28860,
+      "undistributed": 154440,
+      "gop": 764400,
+      "gopMarginPct": 34.5,
+      "goppar": 58.2,
+      "noi": 448500,
+      "noiMarginPct": 20.2,
+      "ebitda": 522600,
+      "ebitdaMarginPct": 23.6,
+      "payrollPct": 20.8,
+      "fbProfit": 110760,
+      "fbMarginPct": 29.0,
+      "costPerOccupiedRoom": 45.8,
+      "flowThroughPct": 41.5,
+      "expenses": [
+        {
+          "category": "Payroll",
+          "glCode": "6000",
+          "actual": 460200,
+          "priorYear": 421200,
+          "budget": 432900
+        },
+        {
+          "category": "Utilities",
+          "glCode": "6100",
+          "actual": 76440,
+          "priorYear": 70200,
+          "budget": 71760
+        },
+        {
+          "category": "Repairs & Maintenance",
+          "glCode": "6200",
+          "actual": 54600,
+          "priorYear": 49920,
+          "budget": 51480
+        },
+        {
+          "category": "Housekeeping",
+          "glCode": "6300",
+          "actual": 118560,
+          "priorYear": 107640,
+          "budget": 110760
+        },
+        {
+          "category": "F&B COGS + labor",
+          "glCode": "6400",
+          "actual": 271440,
+          "priorYear": 241800,
+          "budget": 249600
+        },
+        {
+          "category": "Marketing",
+          "glCode": "6500",
+          "actual": 37440,
+          "priorYear": 33540,
+          "budget": 35100
+        },
+        {
+          "category": "Insurance",
+          "glCode": "6600",
+          "actual": 28860,
+          "priorYear": 27300,
+          "budget": 28080
+        }
+      ]
+    },
+    {
+      "month": "2026-07",
+      "roomsSold": 12045,
+      "roomsAvailable": 13578,
+      "occupancyPct": 88.7,
+      "adr": 152,
+      "revpar": 134.9,
+      "roomsRevenue": 1832044,
+      "fbRevenue": 397800,
+      "otherRevenue": 97500,
+      "revenue": 2327344,
+      "trevpar": 171.4,
+      "roomsExpense": 378300,
+      "fbExpense": 280800,
+      "payroll": 471900,
+      "utilities": 81900,
+      "repairs": 57720,
+      "housekeeping": 123240,
+      "marketing": 39000,
+      "insurance": 28860,
+      "undistributed": 159900,
+      "gop": 799500,
+      "gopMarginPct": 34.4,
+      "goppar": 58.9,
+      "noi": 469560,
+      "noiMarginPct": 20.2,
+      "ebitda": 549900,
+      "ebitdaMarginPct": 23.6,
+      "payrollPct": 20.3,
+      "fbProfit": 117000,
+      "fbMarginPct": 29.4,
+      "costPerOccupiedRoom": 46.1,
+      "flowThroughPct": 31.7,
+      "expenses": [
+        {
+          "category": "Payroll",
+          "glCode": "6000",
+          "actual": 471900,
+          "priorYear": 432900,
+          "budget": 444600
+        },
+        {
+          "category": "Utilities",
+          "glCode": "6100",
+          "actual": 81900,
+          "priorYear": 74100,
+          "budget": 76440
+        },
+        {
+          "category": "Repairs & Maintenance",
+          "glCode": "6200",
+          "actual": 57720,
+          "priorYear": 53040,
+          "budget": 54600
+        },
+        {
+          "category": "Housekeeping",
+          "glCode": "6300",
+          "actual": 123240,
+          "priorYear": 113100,
+          "budget": 117000
+        },
+        {
+          "category": "F&B COGS + labor",
+          "glCode": "6400",
+          "actual": 280800,
+          "priorYear": 257400,
+          "budget": 265200
+        },
+        {
+          "category": "Marketing",
+          "glCode": "6500",
+          "actual": 39000,
+          "priorYear": 35100,
+          "budget": 36660
+        },
+        {
+          "category": "Insurance",
+          "glCode": "6600",
+          "actual": 28860,
+          "priorYear": 27300,
+          "budget": 28080
+        }
+      ]
+    },
+    {
+      "month": "2026-08",
+      "roomsSold": 12250,
+      "roomsAvailable": 13578,
+      "occupancyPct": 90.2,
+      "adr": 158,
+      "revpar": 142.1,
+      "roomsRevenue": 1930110,
+      "fbRevenue": 417300,
+      "otherRevenue": 102960,
+      "revenue": 2450370,
+      "trevpar": 180.5,
+      "roomsExpense": 391560,
+      "fbExpense": 294840,
+      "payroll": 483600,
+      "utilities": 87360,
+      "repairs": 60840,
+      "housekeeping": 128700,
+      "marketing": 40560,
+      "insurance": 29640,
+      "undistributed": 163800,
+      "gop": 847080,
+      "gopMarginPct": 34.6,
+      "goppar": 62.4,
+      "noi": 499200,
+      "noiMarginPct": 20.4,
+      "ebitda": 583440,
+      "ebitdaMarginPct": 23.8,
+      "payrollPct": 19.7,
+      "fbProfit": 122460,
+      "fbMarginPct": 29.3,
+      "costPerOccupiedRoom": 46.8,
+      "flowThroughPct": 38.7,
+      "expenses": [
+        {
+          "category": "Payroll",
+          "glCode": "6000",
+          "actual": 483600,
+          "priorYear": 444600,
+          "budget": 456300
+        },
+        {
+          "category": "Utilities",
+          "glCode": "6100",
+          "actual": 87360,
+          "priorYear": 78000,
+          "budget": 81120
+        },
+        {
+          "category": "Repairs & Maintenance",
+          "glCode": "6200",
+          "actual": 60840,
+          "priorYear": 54600,
+          "budget": 56160
+        },
+        {
+          "category": "Housekeeping",
+          "glCode": "6300",
+          "actual": 128700,
+          "priorYear": 117000,
+          "budget": 120900
+        },
+        {
+          "category": "F&B COGS + labor",
+          "glCode": "6400",
+          "actual": 294840,
+          "priorYear": 269100,
+          "budget": 276900
+        },
+        {
+          "category": "Marketing",
+          "glCode": "6500",
+          "actual": 40560,
+          "priorYear": 35880,
+          "budget": 37440
+        },
+        {
+          "category": "Insurance",
+          "glCode": "6600",
+          "actual": 29640,
+          "priorYear": 28080,
+          "budget": 28860
+        }
+      ]
+    },
+    {
+      "month": "2026-09",
+      "roomsSold": 10950,
+      "roomsAvailable": 13140,
+      "occupancyPct": 83.3,
+      "adr": 145,
+      "revpar": 120.9,
+      "roomsRevenue": 1588626,
+      "fbRevenue": 354900,
+      "otherRevenue": 85800,
+      "revenue": 2029326,
+      "trevpar": 154.4,
+      "roomsExpense": 354900,
+      "fbExpense": 257400,
+      "payroll": 452400,
+      "utilities": 84240,
+      "repairs": 63180,
+      "housekeeping": 115440,
+      "marketing": 42900,
+      "insurance": 30420,
+      "undistributed": 156000,
+      "gop": 666900,
+      "gopMarginPct": 32.9,
+      "goppar": 50.8,
+      "noi": 372840,
+      "noiMarginPct": 18.4,
+      "ebitda": 460200,
+      "ebitdaMarginPct": 22.7,
+      "payrollPct": 22.3,
+      "fbProfit": 97500,
+      "fbMarginPct": 27.5,
+      "costPerOccupiedRoom": 49.2,
+      "flowThroughPct": 42.8,
+      "expenses": [
+        {
+          "category": "Payroll",
+          "glCode": "6000",
+          "actual": 452400,
+          "priorYear": 413400,
+          "budget": 425100
+        },
+        {
+          "category": "Utilities",
+          "glCode": "6100",
+          "actual": 84240,
+          "priorYear": 74880,
+          "budget": 77220
+        },
+        {
+          "category": "Repairs & Maintenance",
+          "glCode": "6200",
+          "actual": 63180,
+          "priorYear": 56160,
+          "budget": 57720
+        },
+        {
+          "category": "Housekeeping",
+          "glCode": "6300",
+          "actual": 115440,
+          "priorYear": 106080,
+          "budget": 109200
+        },
+        {
+          "category": "F&B COGS + labor",
+          "glCode": "6400",
+          "actual": 257400,
+          "priorYear": 237900,
+          "budget": 245700
+        },
+        {
+          "category": "Marketing",
+          "glCode": "6500",
+          "actual": 42900,
+          "priorYear": 36660,
+          "budget": 38220
+        },
+        {
+          "category": "Insurance",
+          "glCode": "6600",
+          "actual": 30420,
+          "priorYear": 28080,
+          "budget": 28860
+        }
+      ]
+    }
+  ]
+}

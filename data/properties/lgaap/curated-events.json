@@ -1,0 +1,85 @@
+{
+  "_readme": "Hand-maintained events no feed covers: trade shows, marquee annual events, announced concerts. Keep sourceUrl pointing at the official page and update lastVerified (YYYY-MM-DD) whenever someone confirms the dates. Trade-show dates were taken from the Javits Center calendar and each show's organizer, checked 2026-12-05 - confirm on the official site before outreach.",
+  "events": [
+    {
+      "id": "us-open-2027",
+      "name": "US Open Tennis Championships (qualifying from Aug 22; main draw Aug 29 - Sep 12)",
+      "startsAt": "2027-08-22",
+      "endsAt": "2027-09-12",
+      "venue": "USTA Billie Jean King National Tennis Center",
+      "category": "sports",
+      "organizer": "USTA",
+      "sourceUrl": "https://www.usopen.org/",
+      "infoUrl": "https://www.usopen.org/en_US/info/contact_us/index.html",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "id": "citi-foo-fighters-2027",
+      "name": "Foo Fighters with Public Enemy at Citi Field",
+      "startsAt": "2027-07-16",
+      "venue": "Citi Field",
+      "category": "concert",
+      "organizer": "Citi Field Concert Series",
+      "sourceUrl": "https://www.mlb.com/mets/tickets/concerts",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "id": "citi-slipknot-2027",
+      "name": "Slipknot with Bring Me The Horizon at Citi Field",
+      "startsAt": "2027-07-18",
+      "venue": "Citi Field",
+      "category": "concert",
+      "organizer": "Citi Field Concert Series",
+      "sourceUrl": "https://www.mlb.com/mets/tickets/concerts/slipknot",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "id": "citi-fall-out-boy-2027",
+      "name": "Fall Out Boy with The Offspring and Good Charlotte at Citi Field",
+      "startsAt": "2027-08-01",
+      "venue": "Citi Field",
+      "category": "concert",
+      "organizer": "Citi Field Concert Series",
+      "sourceUrl": "https://www.mlb.com/mets/tickets/concerts/fall-out-boy",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "id": "nyc-marathon-2027",
+      "name": "TCS New York City Marathon",
+      "startsAt": "2027-11-07",
+      "venue": "Central Park finish, Manhattan",
+      "lat": 40.7679,
+      "lng": -73.9735,
+      "category": "sports",
+      "organizer": "New York Road Runners",
+      "sourceUrl": "https://www.nyrr.org/tcsnycmarathon",
+      "lastVerified": "2026-12-05"
+    },
+
+    { "id": "javits-ai-summit-2026", "name": "AI Summit New York", "startsAt": "2026-12-09", "endsAt": "2026-12-10", "venue": "Javits Center", "category": "conference", "organizer": "AI Summit New York", "sourceUrl": "https://www.javitscenter.com/calendar", "infoUrl": "https://newyork.theaisummit.com/", "lastVerified": "2026-12-05" },
+    { "id": "javits-nrf-2027", "name": "NRF 2027: Retail's Big Show", "startsAt": "2027-01-10", "endsAt": "2027-01-12", "venue": "Javits Center", "category": "conference", "organizer": "National Retail Federation", "sourceUrl": "https://www.javitscenter.com/calendar", "infoUrl": "https://nrfbigshow.nrf.com/", "lastVerified": "2026-12-05" },
+    { "id": "javits-texworld-winter-2027", "name": "Texworld USA and Apparel Sourcing New York (winter)", "startsAt": "2027-01-19", "endsAt": "2027-01-21", "venue": "Javits Center", "category": "conference", "organizer": "Messe Frankfurt", "sourceUrl": "https://www.javitscenter.com/calendar", "infoUrl": "https://texworld-usa.us.messefrankfurt.com/", "lastVerified": "2026-12-05" },
+    { "id": "javits-nynow-winter-2027", "name": "NY NOW Winter Show", "startsAt": "2027-01-31", "endsAt": "2027-02-02", "venue": "Javits Center", "category": "conference", "organizer": "NY NOW / Emerald", "sourceUrl": "https://www.javitscenter.com/calendar", "infoUrl": "https://www.nynow.com/", "lastVerified": "2026-12-05" },
+    { "id": "javits-coterie-magic-feb-2027", "name": "COTERIE, MAGIC and CurveNewYork (February)", "startsAt": "2027-02-07", "endsAt": "2027-02-09", "venue": "Javits Center", "category": "conference", "organizer": "Informa Markets", "sourceUrl": "https://www.javitscenter.com/calendar", "infoUrl": "https://www.coteriefashionevents.com/", "lastVerified": "2026-12-05" },
+    { "id": "javits-toy-fair-2027", "name": "Toy Fair New York", "startsAt": "2027-02-20", "endsAt": "2027-02-23", "venue": "Javits Center", "category": "conference", "organizer": "The Toy Association", "sourceUrl": "https://www.javitscenter.com/calendar", "infoUrl": "https://www.toyassociation.org/", "lastVerified": "2026-12-05" },
+    { "id": "javits-legalweek-2027", "name": "Legalweek", "startsAt": "2027-03-01", "endsAt": "2027-03-03", "venue": "Javits Center", "category": "conference", "organizer": "ALM / Law.com", "sourceUrl": "https://www.javitscenter.com/calendar", "infoUrl": "https://event.law.com/", "lastVerified": "2026-12-05" },
+    { "id": "javits-build-expo-2027", "name": "New York Build Expo", "startsAt": "2027-03-02", "endsAt": "2027-03-03", "venue": "Javits Center", "category": "conference", "organizer": "New York Build Expo", "sourceUrl": "https://www.javitscenter.com/calendar", "infoUrl": "https://www.newyorkbuildexpo.com/", "lastVerified": "2026-12-05" },
+    { "id": "javits-coffee-fest-2027", "name": "Coffee Fest New York and New York Restaurant Show", "startsAt": "2027-03-07", "endsAt": "2027-03-09", "venue": "Javits Center", "category": "conference", "organizer": "Coffee Fest", "sourceUrl": "https://www.javitscenter.com/calendar", "infoUrl": "https://www.coffeefest.com/", "lastVerified": "2026-12-05" },
+    { "id": "javits-ja-new-york-2027", "name": "JA New York (jewelry trade show)", "startsAt": "2027-03-14", "endsAt": "2027-03-16", "venue": "Javits Center", "category": "conference", "organizer": "JA New York", "sourceUrl": "https://www.javitscenter.com/calendar", "lastVerified": "2026-12-05" },
+    { "id": "javits-auto-show-2027", "name": "New York International Auto Show", "startsAt": "2027-03-26", "endsAt": "2027-04-04", "venue": "Javits Center", "category": "conference", "organizer": "New York International Auto Show", "sourceUrl": "https://www.javitscenter.com/calendar", "lastVerified": "2026-12-05" },
+    { "id": "javits-interphex-2027", "name": "INTERPHEX", "startsAt": "2027-04-13", "endsAt": "2027-04-15", "venue": "Javits Center", "category": "conference", "sourceUrl": "https://www.javitscenter.com/calendar", "infoUrl": "https://www.interphex.com/", "lastVerified": "2026-12-05" },
+    { "id": "javits-luxe-pack-2027", "name": "LUXE PACK New York", "startsAt": "2027-05-05", "endsAt": "2027-05-06", "venue": "Javits Center", "category": "conference", "sourceUrl": "https://www.javitscenter.com/calendar", "lastVerified": "2026-12-05" },
+    { "id": "javits-mdm-east-2027", "name": "MD&M East", "startsAt": "2027-05-19", "endsAt": "2027-05-20", "venue": "Javits Center", "category": "conference", "sourceUrl": "https://www.javitscenter.com/calendar", "lastVerified": "2026-12-05" },
+    { "id": "javits-bild-expo-2027", "name": "BILD Expo", "startsAt": "2027-05-25", "endsAt": "2027-05-26", "venue": "Javits Center", "category": "conference", "sourceUrl": "https://www.javitscenter.com/calendar", "lastVerified": "2026-12-05" },
+    { "id": "javits-franchise-expo-2027", "name": "International Franchise Expo", "startsAt": "2027-06-04", "endsAt": "2027-06-05", "venue": "Javits Center", "category": "conference", "sourceUrl": "https://www.javitscenter.com/calendar", "infoUrl": "https://www.franchiseexpo.com/", "lastVerified": "2026-12-05" },
+    { "id": "javits-commercenext-2027", "name": "CommerceNext and NYSCC Suppliers' Day", "startsAt": "2027-06-08", "endsAt": "2027-06-09", "venue": "Javits Center", "category": "conference", "sourceUrl": "https://www.javitscenter.com/calendar", "lastVerified": "2026-12-05" },
+    { "id": "javits-insurtech-2027", "name": "Insurtech Insights USA", "startsAt": "2027-06-09", "endsAt": "2027-06-10", "venue": "Javits Center", "category": "conference", "sourceUrl": "https://www.javitscenter.com/calendar", "lastVerified": "2026-12-05" },
+    { "id": "javits-fancy-food-2027", "name": "Summer Fancy Food Show", "startsAt": "2027-07-25", "endsAt": "2027-07-27", "venue": "Javits Center", "category": "conference", "sourceUrl": "https://www.javitscenter.com/calendar", "lastVerified": "2026-12-05" },
+    { "id": "javits-nynow-summer-2027", "name": "NY NOW (summer)", "startsAt": "2027-08-08", "endsAt": "2027-08-10", "venue": "Javits Center", "category": "conference", "sourceUrl": "https://www.javitscenter.com/calendar", "infoUrl": "https://www.nynow.com/", "lastVerified": "2026-12-05" },
+    { "id": "javits-coterie-magic-sep-2027", "name": "COTERIE and MAGIC (September)", "startsAt": "2027-09-12", "endsAt": "2027-09-14", "venue": "Javits Center", "category": "conference", "organizer": "Informa Markets", "sourceUrl": "https://www.javitscenter.com/calendar", "infoUrl": "https://www.coteriefashionevents.com/", "lastVerified": "2026-12-05" },
+    { "id": "javits-makeup-2027", "name": "MakeUp in New York", "startsAt": "2027-09-22", "endsAt": "2027-09-23", "venue": "Javits Center", "category": "conference", "sourceUrl": "https://www.javitscenter.com/calendar", "lastVerified": "2026-12-05" },
+    { "id": "javits-nab-show-ny-2027", "name": "NAB Show New York", "startsAt": "2027-09-29", "endsAt": "2027-09-30", "venue": "Javits Center", "category": "conference", "organizer": "National Association of Broadcasters", "sourceUrl": "https://www.javitscenter.com/calendar", "lastVerified": "2026-12-05" },
+    { "id": "javits-ny-vet-2027", "name": "New York Vet", "startsAt": "2027-10-28", "endsAt": "2027-10-29", "venue": "Javits Center", "category": "conference", "sourceUrl": "https://www.javitscenter.com/calendar", "lastVerified": "2026-12-05" },
+    { "id": "javits-icff-2027", "name": "ICFF (International Contemporary Furniture Fair)", "startsAt": "2027-11-14", "endsAt": "2027-11-16", "venue": "Javits Center", "category": "conference", "sourceUrl": "https://www.javitscenter.com/calendar", "lastVerified": "2026-12-05" }
+  ]
+}

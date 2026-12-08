@@ -1,0 +1,47 @@
+[
+  {
+    "eventId": "sample-citi-field-1",
+    "name": "Citi Field Winter Festival",
+    "startsAt": "2026-12-12T18:00:00-05:00",
+    "endsAt": null,
+    "venue": "Citi Field",
+    "organizer": "New York Mets",
+    "sourceUrl": "https://www.mlb.com/mets/tickets",
+    "infoUrl": "https://www.mlb.com/mets",
+    "publicEmail": null,
+    "emailStatus": "not_found",
+    "lat": 40.7571,
+    "lng": -73.8458,
+    "category": "community"
+  },
+  {
+    "eventId": "sample-ashe-1",
+    "name": "Arthur Ashe Stadium Concert Weekend",
+    "startsAt": "2026-12-19T19:00:00-05:00",
+    "endsAt": "2026-12-20T23:00:00-05:00",
+    "venue": "Arthur Ashe Stadium",
+    "organizer": "USTA Billie Jean King National Tennis Center",
+    "sourceUrl": "https://www.ustanow.com/",
+    "infoUrl": null,
+    "publicEmail": null,
+    "emailStatus": "not_found",
+    "lat": 40.7498,
+    "lng": -73.8456,
+    "category": "concert"
+  },
+  {
+    "eventId": "sample-queens-expo",
+    "name": "Queens Business & Travel Expo",
+    "startsAt": "2027-01-15T09:00:00-05:00",
+    "endsAt": "2027-01-16T17:00:00-05:00",
+    "venue": "Local convention venue near LGA",
+    "organizer": "Queens Chamber of Commerce",
+    "sourceUrl": "https://www.queenschamber.org/",
+    "infoUrl": "https://www.queenschamber.org/contact",
+    "publicEmail": "info@queenschamber.org",
+    "emailStatus": "sample_public_listing",
+    "lat": 40.762,
+    "lng": -73.861,
+    "category": "conference"
+  }
+]
